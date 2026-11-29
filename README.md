@@ -176,7 +176,7 @@ Este repo intenta demostrar que puedo:
 
 - GitHub: [lioncarballo88](https://github.com/lioncarballo88)
 - Instagram: [lion_carballo](https://www.instagram.com/lion_carballo/)
-- WhatsApp: [274 139 0272](https://wa.me/522741390272)
+- WhatsApp: (https://wa.me/529842044965)
 - Email: lioncarballo@gmail.com
 
 ## Licencia
