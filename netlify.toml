@@ -3,8 +3,32 @@
 [build]
   publish = "bin"
 
-# El formulario de contacto usa Netlify Forms (ver bin/index.html).
-# Tras el primer deploy, activa el aviso por correo en Site settings > Forms.
+# URLs limpias: las entradas de bin/_redirects mapean cada URL limpia
+# a su archivo HTML plano. Aquí van los 301 para el dominio y las rutas viejas.
 
-# URLs limpias: /blog en lugar de /blog.html
-# (main.js detecta las páginas por elementos del DOM, no por el nombre del archivo)
+[[redirects]]
+  from = "https://www.bpmkt.netlify.app/*"
+  to = "https://bpmkt.netlify.app/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/proyecto"
+  to = "/proyectos/"
+  status = 301
+
+[[redirects]]
+  from = "/proyecto.html"
+  to = "/proyectos/"
+  status = 301
+
+[[redirects]]
+  from = "/post-detail"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/post-detail.html"
+  to = "/blog/"
+  status = 301
+

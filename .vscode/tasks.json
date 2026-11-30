@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "bp-setup-dirs",
+      "type": "shell",
+      "command": "bash -lc \"cd /vscode-vfs/github/lioncarballo88/blackpixel-web && echo ===PWD_START=== && pwd && echo ===PWD_END=== && echo ===LS_START=== && ls -la && echo ===LS_END=== && mkdir -p bin/assets/css bin/assets/images/proyectos bin/servicios/diseno-web bin/servicios/publicidad-redes-google bin/servicios/estrategia-crecimiento bin/proyectos/zavala-ashane-builders bin/proyectos/repro-ai bin/proyectos/interprete-legal bin/nosotros bin/blog/cuanto-cuesta-una-pagina-web-veracruz bin/blog/seo-local-tres-valles bin/blog/tarjeta-digital-vs-tarjeta-impresa bin/contacto bin/privacidad && echo ===FIND_START=== && find bin -type d | sort && echo ===FIND_END===\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "bp-cleanup",
+      "type": "shell",
+      "command": "bash -lc \"rm -f /vscode-vfs/github/lioncarballo88/blackpixel-web/.vscode/tasks.json\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "bp-serve",
+      "type": "shell",
+      "command": "bash /vscode-vfs/github/lioncarballo88/blackpixel-web/bp-serve.sh",
+      "problemMatcher": []
+    }
+  ]
+}

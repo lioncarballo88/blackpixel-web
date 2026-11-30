@@ -808,7 +808,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const fragment = document.createDocumentFragment();
         posts.forEach((post, index) => {
             const a = document.createElement('a');
-            a.href = `post-detail.html?slug=${post.slug}`;
+            a.href = `/blog/${post.slug}/`;
             a.className = 'block bg-zinc-800 rounded-lg overflow-hidden shadow-lg hover:shadow-cyan-500/20 transition-shadow duration-300 fade-in-up';
             a.style.animationDelay = `${index * 60}ms`;
             a.innerHTML = `
@@ -833,7 +833,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const submitBtn = document.getElementById('submitBtn');
     const formStatus = document.getElementById('formStatus');
     const formWhatsApp = document.getElementById('formWhatsApp');
-    const WHATSAPP_NUMBER = '522741390272';
+    const WHATSAPP_NUMBER = '529842044965';
 
     function setFormStatus(message, type) {
         if (!formStatus) return;
@@ -1015,7 +1015,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     ${post.content}
                 </div>
                 <div class="mt-12 pt-8 border-t border-zinc-800">
-                    <a href="blog.html" class="text-cyan-400 hover:text-white transition-colors text-sm uppercase font-semibold">&larr; Volver al Blog</a>
+                    <a href="/blog/" class="text-cyan-400 hover:text-white transition-colors text-sm uppercase font-semibold">&larr; Volver al Blog</a>
                 </div>
             `;
         }
@@ -1046,7 +1046,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
     const PROJECTS = [
         {
-            slug: 'zavala-ashane',
+            slug: 'zavala-ashane-builders',
             name: 'Zavala Ashane Builders',
             category: 'Diseño Web • Construcción',
             tagline: 'Un sitio propio para una constructora que vivía solo de recomendaciones boca a boca.',
@@ -1209,7 +1209,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             Visitar el sitio &nearr;
                         </a>
                         ` : ''}
-                        <a href="index.html#contacto" class="border border-zinc-700 bg-black text-white px-8 py-4 font-black uppercase text-[11px] tracking-[0.2em] hover:border-cyan-500 hover:text-cyan-400 transition-colors duration-500 text-center">
+                        <a href="/contacto/" class="border border-zinc-700 bg-black text-white px-8 py-4 font-black uppercase text-[11px] tracking-[0.2em] hover:border-cyan-500 hover:text-cyan-400 transition-colors duration-500 text-center">
                             Quiero algo así
                         </a>
                     </div>
@@ -1288,13 +1288,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 <section class="border-t border-zinc-800 pt-12 mb-16">
                     <p class="text-3xl md:text-4xl font-black uppercase text-white leading-none mb-6">¿Tu proyecto es el <span class="text-[#22D3EE]">siguiente?</span></p>
-                    <a href="index.html#contacto" class="inline-block bg-cyan-400 text-black px-10 py-5 font-black uppercase text-[11px] tracking-[0.2em] hover:bg-white transition-colors duration-500">
+                    <a href="/contacto/" class="inline-block bg-cyan-400 text-black px-10 py-5 font-black uppercase text-[11px] tracking-[0.2em] hover:bg-white transition-colors duration-500">
                         Diagnóstico de mi marca
                     </a>
                 </section>
 
                 <nav aria-label="Siguiente proyecto" class="border-t border-zinc-800 pt-8">
-                    <a href="proyecto.html?slug=${next.slug}" class="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <a href="/proyectos/${next.slug}/" class="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                         <span class="text-[10px] font-black uppercase tracking-[0.3em] text-gray-500">Siguiente proyecto</span>
                         <span class="flex items-center gap-3 text-white font-black uppercase text-xl md:text-2xl tracking-tighter group-hover:text-cyan-400 transition-colors">
                             ${next.name}
@@ -1326,7 +1326,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="text-center py-20">
                     <p class="text-2xl font-black uppercase text-white mb-4">Proyecto no encontrado</p>
                     <p class="text-gray-500 mb-8">El caso de estudio que buscas no existe o cambió de nombre.</p>
-                    <a href="index.html#portafolio" class="inline-block bg-cyan-400 text-black px-8 py-4 font-black uppercase text-[11px] tracking-[0.2em] hover:bg-white transition-colors">Ver todos los proyectos</a>
+                    <a href="/#portafolio" class="inline-block bg-cyan-400 text-black px-8 py-4 font-black uppercase text-[11px] tracking-[0.2em] hover:bg-white transition-colors">Ver todos los proyectos</a>
                 </div>
             `;
         } else {
@@ -1338,7 +1338,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     ${PROJECTS.map(p => `
-                        <a href="proyecto.html?slug=${p.slug}" class="group border border-zinc-800 bg-[#0a0a0a] p-8 hover:border-cyan-400/60 transition-colors">
+                        <a href="/proyectos/${p.slug}/" class="group border border-zinc-800 bg-[#0a0a0a] p-8 hover:border-cyan-400/60 transition-colors">
                             <span class="text-[10px] font-black uppercase tracking-[0.3em] text-cyan-400 block mb-3">${p.category}</span>
                             <h2 class="text-2xl font-black uppercase text-white mb-3 group-hover:text-cyan-400 transition-colors">${p.name}</h2>
                             <p class="text-sm text-gray-500 leading-relaxed mb-6">${p.tagline}</p>

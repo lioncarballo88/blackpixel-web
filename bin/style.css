@@ -1,6 +1,52 @@
-/* Tipografía extra bold para el logo */
-h1, .font-black {
-    letter-spacing: -0.05em;
+/* ============================================================
+   Sistema tipográfico editorial — Inter (neogrotesca)
+   Estilo moderno, limpio y minimalista. La fuente se importa
+   desde Google Fonts en el <head> de cada página.
+   ============================================================ */
+
+/* Familia base para todo el sitio */
+html {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* ---------- Títulos principales (H1 y Hero) ----------
+   Uppercase, peso Regular (evita el bold excesivo), interlineado
+   muy ajustado e interletraje ligeramente negativo.
+   Se usa !important para imponerse a las utilidades de peso,
+   tracking y line-height heredadas de la maqueta anterior. */
+h1 {
+    text-transform: uppercase !important;
+    font-weight: 400 !important;
+    line-height: 0.95 !important;
+    letter-spacing: -0.03em !important;
+}
+
+/* ---------- Subtítulos y títulos de tarjetas (H2, H3, H4) ----------
+   Uppercase, peso Medium, line-height 1.1 y letter-spacing -0.01em. */
+h2,
+h3,
+h4 {
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    line-height: 1.1 !important;
+    letter-spacing: -0.01em !important;
+}
+
+/* ---------- Párrafos y textos descriptivos ----------
+   Peso Regular, line-height 1.5 e interletraje normal. */
+p {
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: normal !important;
 }
 
 /* Transición suave para elementos interactivos */
@@ -20,11 +66,6 @@ input:focus + label, textarea:focus + label {
 }
 .animate-pulse {
     animation: pulse-slow 8s infinite ease-in-out;
-}
-
-/* Scroll suave y configuración de eventos para AOS */
-html {
-    scroll-behavior: smooth;
 }
 
 /* Elementos con AOS son interactivos siempre */
@@ -48,4 +89,55 @@ html {
     .fade-in-up {
         animation: none;
     }
+}
+
+/* ---------- Cuerpo de artículos del blog (páginas estáticas) ---------- */
+.post-body {
+    color: #d1d5db;
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.post-body h2 {
+    font-size: 1.75rem;
+    color: #ffffff;
+    margin: 2.5rem 0 1rem;
+}
+
+.post-body h3 {
+    font-size: 1.25rem;
+    color: #22D3EE;
+    margin: 2rem 0 0.75rem;
+}
+
+.post-body h4 {
+    font-size: 1.05rem;
+    color: #ffffff;
+    margin: 1.5rem 0 0.5rem;
+}
+
+.post-body p {
+    margin: 0 0 1.25rem;
+}
+
+.post-body ul,
+.post-body ol {
+    margin: 0 0 1.25rem 1.5rem;
+}
+
+.post-body ul {
+    list-style: disc;
+}
+
+.post-body ol {
+    list-style: decimal;
+}
+
+.post-body li {
+    margin-bottom: 0.5rem;
+}
+
+.post-body strong {
+    color: #ffffff;
+    font-weight: 600;
 }

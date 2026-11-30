@@ -17,6 +17,10 @@
     <meta name="twitter:title" content="Caso de estudio | Black Pixel">
     <meta name="twitter:description" content="El reto, la solución y los resultados de los proyectos de Black Pixel.">
     <meta name="twitter:image" content="https://bpmkt.netlify.app/assets/images/blackpixel-share.jpg">
+    <!-- Tipografía Inter (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <!-- Tailwind CSS compilado (no CDN) -->
     <link rel="stylesheet" href="tailwind.css">
     <!-- CSS de respaldo crítico -->
@@ -52,7 +56,7 @@
     <!-- Navbar / Menú de navegación -->
     <nav aria-label="Navegación principal" class="fixed top-0 left-0 w-full bg-zinc-900/80 backdrop-blur-md z-50 border-b border-zinc-800">
         <div class="max-w-7xl mx-auto px-6 md:px-10 py-4 md:py-6 flex justify-between items-center">
-            <a href="index.html" aria-label="Ir a la página principal" class="flex items-center group">
+            <a href="/" aria-label="Ir a la página principal" class="flex items-center group">
                 <div class="w-5 h-5 md:w-6 md:h-6 bg-black mr-2 md:mr-3 shadow-[0_0_15px_rgba(34,211,238,0.3)] group-hover:bg-[#22D3EE] transition-colors duration-500"></div>
                 <span class="font-black text-2xl md:text-3xl uppercase tracking-tighter text-white group-hover:text-cyan-500 transition-colors">
                     Black Pixel.
@@ -60,10 +64,11 @@
             </a>
             <!-- Desktop nav -->
             <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-gray-400">
-                <a href="index.html#portafolio" aria-current="page" class="text-[#22D3EE] hover:text-white transition-colors">Proyectos</a>
-                <a href="index.html#servicios" class="hover:text-white transition-colors">Servicios</a>
-                <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
-                <a href="index.html#contacto" class="hover:text-white transition-colors">Contacto</a>
+                <a href="/#portafolio" aria-current="page" class="text-[#22D3EE] hover:text-white transition-colors">Proyectos</a>
+                <a href="/#servicios" class="hover:text-white transition-colors">Servicios</a>
+                <a href="/nosotros/" class="hover:text-white transition-colors">Nosotros</a>
+                <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
+                <a href="/contacto/" class="hover:text-white transition-colors">Contacto</a>
             </div>
             <!-- Mobile hamburger -->
             <button id="menuBtn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false" type="button">
@@ -74,10 +79,11 @@
         </div>
         <!-- Mobile menu -->
         <div id="mobileMenu" class="hidden md:hidden bg-zinc-900 border-t border-zinc-800 px-6 py-4 flex flex-col space-y-4 text-xs font-bold uppercase tracking-widest text-gray-400">
-            <a href="index.html#portafolio" onclick="closeMobileMenu()" class="text-[#22D3EE] hover:text-white transition-colors">Proyectos</a>
-            <a href="index.html#servicios" onclick="closeMobileMenu()" class="hover:text-white transition-colors">Servicios</a>
-            <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
-            <a href="index.html#contacto" onclick="closeMobileMenu()" class="hover:text-white transition-colors">Contacto</a>
+            <a href="/#portafolio" onclick="closeMobileMenu()" class="text-[#22D3EE] hover:text-white transition-colors">Proyectos</a>
+            <a href="/#servicios" onclick="closeMobileMenu()" class="hover:text-white transition-colors">Servicios</a>
+            <a href="/nosotros/" onclick="closeMobileMenu()" class="hover:text-white transition-colors">Nosotros</a>
+            <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
+            <a href="/contacto/" onclick="closeMobileMenu()" class="hover:text-white transition-colors">Contacto</a>
         </div>
     </nav>
 
@@ -85,7 +91,7 @@
         <div class="max-w-6xl mx-auto px-6 md:px-10">
             <!-- Migas de pan -->
             <nav aria-label="Ruta de navegación" class="mb-10">
-                <a href="index.html#portafolio" class="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-gray-500 hover:text-cyan-400 transition-colors">
+                <a href="/#portafolio" class="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-gray-500 hover:text-cyan-400 transition-colors">
                     <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
                     Volver al portafolio
                 </a>
@@ -114,7 +120,7 @@
 
             <div class="flex space-x-6 mt-6 md:mt-0">
                 <a href="https://www.instagram.com/lion_carballo/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-400 transition">Instagram</a>
-                <a href="https://wa.me/522741390272" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-400 transition">WhatsApp</a>
+                <a href="https://wa.me/529842044965" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-400 transition">WhatsApp</a>
             </div>
         </div>
     </footer>
@@ -177,7 +183,7 @@
                 <p>Nos reservamos el derecho de actualizar estos Términos y Condiciones en cualquier momento. La versión más reciente será siempre la que esté publicada en esta página.</p>
 
                 <h3>8. Contacto</h3>
-                <p>Para cualquier pregunta sobre estos términos, por favor contáctanos a través de nuestro formulario o al WhatsApp 274 139 0272.</p>
+                <p>Para cualquier pregunta sobre estos términos, por favor contáctanos a través de nuestro formulario o al WhatsApp +52 984 204 4965.</p>
 
                 <p class="mt-8 text-xs text-gray-500">Última actualización: 27 de Marzo de 2026</p>
             </div>

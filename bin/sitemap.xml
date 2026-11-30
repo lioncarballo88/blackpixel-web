@@ -2,104 +2,104 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bpmkt.netlify.app/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/blog</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/nosotros/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/contacto/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/privacidad/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/blog/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/proyecto?slug=zavala-ashane</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/servicios/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/servicios/diseno-web/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/proyecto?slug=repro-ai</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/servicios/publicidad-redes-google/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/proyecto?slug=interprete-legal</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/servicios/estrategia-crecimiento/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=estrategia-digital-2026</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/proyectos/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/proyectos/zavala-ashane-builders/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/proyectos/repro-ai/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/proyectos/interprete-legal/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bpmkt.netlify.app/blog/tarjeta-digital-vs-tarjeta-impresa/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=diseno-web-rapido</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/blog/cuanto-cuesta-una-pagina-web-veracruz/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=branding-emprendedores</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://bpmkt.netlify.app/blog/seo-local-tres-valles/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=redes-sociales-veracruz</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=apps-moviles-emprendimiento</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=google-ads-emprendedores</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=seo-local-emprendedores</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=email-marketing-efectivo</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=analisis-datos-negocio</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=ecommerce-veracruz</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=contenido-visual-redes</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://bpmkt.netlify.app/post-detail?slug=automatizacion-marketing</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://bpmkt.netlify.app/tarjeta-digital/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 </urlset>

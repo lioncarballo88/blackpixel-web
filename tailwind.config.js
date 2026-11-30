@@ -1,12 +1,24 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./bin/index.html",
-    "./bin/blog.html",
-    "./bin/post-detail.html",
-    "./bin/proyecto.html",
-    "./bin/main.js"
+    "./bin/*.html",
+    "./bin/*.js"
   ],
-  theme: { extend: {} },
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ]
+      },
+      letterSpacing: {
+        tightest: "-0.03em",
+        tighter2: "-0.01em"
+      }
+    }
+  },
   plugins: []
 };
