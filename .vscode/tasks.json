@@ -18,6 +18,12 @@
       "type": "shell",
       "command": "bash /vscode-vfs/github/lioncarballo88/blackpixel-web/bp-serve.sh",
       "problemMatcher": []
+    },
+    {
+      "label": "bp-list-zip",
+      "type": "shell",
+      "command": "bash -lc \"python3 -c 'import zipfile,sys; z=zipfile.ZipFile(sys.argv[1]); [print(str(i.file_size).rjust(10), i.filename, sep=chr(32)*2) for i in z.infolist()]' /session-state/files/attachments/67b9f2f65b010c954197a216a471b477b9eafcc970f2cfe5c1b92ea8f80509ba/assets-rediseno-black-pixel.zip\"",
+      "problemMatcher": []
     }
   ]
 }
