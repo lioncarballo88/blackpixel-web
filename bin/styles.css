@@ -684,3 +684,13 @@ h4 { font-size: 1.1rem; }
         max-width: 420px;
     }
 }
+
+
+/* Galería del mazo — Tarot del Espejo */
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:1.1rem;margin-top:2rem}
+.deck-card{margin:0;cursor:pointer}
+.deck-card img{width:100%;display:block;border-radius:10px;border:1px solid rgba(255,255,255,.08)}
+.deck-card figcaption{text-align:center;margin-top:.5rem;color:#a1a1aa;font-size:.88rem}
+.deck-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:200;padding:1rem}
+.deck-lightbox.open{display:flex}
+.deck-lightbox img{max-height:92vh;max-width:min(92vw,480px);border-radius:12px}
